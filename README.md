@@ -1,4 +1,4 @@
-# Proyecto Fase II — Asistente administrativo de Clínica Nakashima
+# Asistente administrativo de Clínica Nakashima
 
 **Curso:** Gestión de proyectos de inteligencia artificial — Universidad Tecmilenio  
 **Tipo:** Prototipo académico local, con datos sintéticos  
